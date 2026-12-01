@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.o
+*.obj
+/spnet
+/spnet.dSYM/
+/.pytest_cache/
+/archive/generated/
+
+.vscode/
+.DS_Store
